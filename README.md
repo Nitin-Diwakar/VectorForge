@@ -1,4 +1,5 @@
 # VectorForge — Build a Vector Database from Scratch in Python
+![UI](static/UI.png)
 
 A from-scratch **Vector Database** (Python / FastAPI port of the original C++ project) with a web UI.
 Implements **HNSW**, **KD-Tree**, and **Brute Force** search side-by-side, with a **recall@k benchmark**
